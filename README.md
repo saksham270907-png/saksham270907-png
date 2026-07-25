@@ -3,7 +3,7 @@
 </p>
 Hi 👋 I'm Saksham Chopra
 💻 CSE Student @ Chitkara University
-🚀 Learning DSA | Frontend | AI/ML
+🚀 Learning DSA | Frontend
 Currently Learning
 - DSA
 - Java
