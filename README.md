@@ -18,10 +18,6 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00D4FF?style=for-the-badge&labelColor=090979" alt="Learning and building"/>
-
-<img src="https://img.shields.io/badge/FOCUS-JAVA%20%7C%20DSA-7B2FF7?style=for-the-badge&labelColor=090979" alt="Java and DSA"/>
-
 </div>
 
 <br/>
