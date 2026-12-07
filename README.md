@@ -50,5 +50,3 @@ MINDSET    : Learn • Build • Improve
   <h3>⚡ LEARN. BUILD. REPEAT. ⚡</h3>
   <p>Thanks for visiting my profile!</p>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203
