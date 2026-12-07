@@ -16,12 +16,9 @@
   alt="Animated introduction"
 />
 
-<br/><br/>
-
 </div>
 
 <br/>
-
 ## ⚡ Developer Identity
 
 ```text
