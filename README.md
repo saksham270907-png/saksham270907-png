@@ -43,26 +43,6 @@ MINDSET    : Learn • Build • Improve
   <img src="https://skillicons.dev/icons?i=java,html,css,js,git,github,vscode" />
 </div>
 
-## 📂 Featured Repository
-
-<div align="center">
-  <a href="https://github.com/saksham270907-png/DSA-JAVA">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saksham270907-png&repo=DSA-JAVA&theme=tokyonight" />
-  </a>
-</div>
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saksham270907-png&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham270907-png&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saksham270907-png&theme=tokyonight&hide_border=true" />
-</div>
 
 ---
 
