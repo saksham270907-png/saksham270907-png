@@ -20,22 +20,6 @@
 
 <br/>
 
-## 🚗 Featured Project: RideHub
-
-**RideHub – Share the Journey** is a Java-based ride-sharing application with a web frontend. Drivers can publish rides and manage booking requests, while passengers can search for rides, book seats, and track booking status. The project uses Java, JDBC, and MySQL.
-
-<div align="center">
-
-[![LIVE DEMO](https://img.shields.io/badge/LIVE_DEMO-Open%20RideHub-e53935?style=for-the-badge)](https://saksham270907-png.github.io/RideHub/)
-
-[![SOURCE CODE](https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/saksham270907-png/RideHub)
-
-</div>
-
-> The live demo currently publishes the frontend. Login, booking, and other database features need the Java backend and MySQL database to be hosted online as well.
-
----
-
 ⚡ Developer Identity
 
 ```text
@@ -45,6 +29,20 @@ UNIVERSITY : Chitkara University
 FOCUS      : DSA | Java | Frontend Development
 MINDSET    : Learn • Build • Improve
 ```
+
+## 🚀 Featured Projects
+
+### 🚗 RideHub — Share the Journey
+
+A Java ride-sharing app with a web frontend. Drivers can publish rides and manage booking requests; passengers can search rides, book seats, and track booking status.
+
+**Tech:** Java · JDBC · MySQL · HTML · CSS · JavaScript
+
+[🚀 **LIVE DEMO**](https://saksham270907-png.github.io/RideHub/) &nbsp; | &nbsp; [📂 **SOURCE CODE**](https://github.com/saksham270907-png/RideHub)
+
+> The live demo currently shows the frontend. Login and booking features need the Java backend and MySQL database to be hosted online.
+
+---
 
 ## 🚀 About Me
 
