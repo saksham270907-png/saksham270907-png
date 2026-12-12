@@ -47,7 +47,7 @@ MINDSET    : Learn • Build • Improve
         &nbsp;
         <a href="https://github.com/saksham270907-png/RideHub"><img src="https://img.shields.io/static/v1?label=&message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge" alt="Source Code"/></a>
       </p>
-      <p><sub>The demo currently shows the frontend. Login and booking need the Java backend and MySQL hosted online.</sub></p>
+      <p></p>
     </td>
     <td width="50%" valign="top">
       <h3>🎵 MOODIFY — Music For Your Mood</h3>
@@ -68,16 +68,6 @@ MINDSET    : Learn • Build • Improve
 </table>
 
 ---
-
-## 🚀 About Me
-
-- 👋 Hi, I'm **Saksham Chopra**.
-- 🎓 Computer Science Engineering student at Chitkara University.
-- 💻 Currently learning **Data Structures and Algorithms using Java**.
-- 🌱 Exploring **Frontend Development**.
-- 🎯 Focused on improving problem-solving and development skills.
-- ⚡ Believe in learning by building and practising consistently.
-
 ## 🧠 Current Focus
 
 | Area | Status |
