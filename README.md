@@ -32,15 +32,29 @@ MINDSET    : Learn • Build • Improve
 
 ## 🚀 Featured Projects
 
-### 🚗 RideHub — Share the Journey
-
-A Java ride-sharing app with a web frontend. Drivers can publish rides and manage booking requests; passengers can search rides, book seats, and track booking status.
-
-**Tech:** Java · JDBC · MySQL · HTML · CSS · JavaScript
-
-[🚀 **LIVE DEMO**](https://saksham270907-png.github.io/RideHub/) &nbsp; | &nbsp; [📂 **SOURCE CODE**](https://github.com/saksham270907-png/RideHub)
-
-> The live demo currently shows the frontend. Login and booking features need the Java backend and MySQL database to be hosted online.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 RideHub — Share the Journey</h3>
+      <p>A Java ride-sharing app where drivers publish rides and manage requests, while passengers search, book seats, and track booking status.</p>
+      <p><strong>Tech:</strong> Java · JDBC · MySQL · HTML · CSS · JavaScript</p>
+      <p>
+        <a href="https://saksham270907-png.github.io/RideHub/">🚀 LIVE DEMO</a>
+        &nbsp;&nbsp;
+        <a href="https://github.com/saksham270907-png/RideHub">📂 SOURCE CODE</a>
+      </p>
+      <p><sub>The demo currently shows the frontend; booking and login need the Java backend and MySQL hosted online.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎵 MOODIFY — Music For Your Mood</h3>
+      <p>A frontend project that suggests songs by mood and language, with links to search and play tracks on YouTube.</p>
+      <p><strong>Tech:</strong> React · Vite · JavaScript</p>
+      <p>
+        <a href="https://github.com/saksham270907-png/Front-End-Project">📂 SOURCE CODE</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
