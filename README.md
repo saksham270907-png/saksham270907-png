@@ -59,6 +59,8 @@ MINDSET    : Learn • Build • Improve
       </ul>
       <p><strong>Tech:</strong> React · Vite · JavaScript</p>
       <p>
+        <a href="https://saksham270907-png.github.io/Front-End-Project/"><img src="https://img.shields.io/static/v1?label=&message=LIVE%20DEMO&color=1D4ED8&style=for-the-badge" alt="Live Demo"/></a>
+        &nbsp;
         <a href="https://github.com/saksham270907-png/Front-End-Project"><img src="https://img.shields.io/static/v1?label=&message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge" alt="Source Code"/></a>
       </p>
     </td>
