@@ -36,21 +36,30 @@ MINDSET    : Learn • Build • Improve
   <tr>
     <td width="50%" valign="top">
       <h3>🚗 RideHub — Share the Journey</h3>
-      <p>A Java ride-sharing app where drivers publish rides and manage requests, while passengers search, book seats, and track booking status.</p>
-      <p><strong>Tech:</strong> Java · JDBC · MySQL · HTML · CSS · JavaScript</p>
+      <p>A Java ride-sharing app for drivers to publish rides and manage requests, and passengers to find rides and book seats.</p>
+      <ul>
+        <li>Publish rides and manage booking requests</li>
+        <li>Search rides, book seats, and track status</li>
+        <li>Java, JDBC, and MySQL</li>
+      </ul>
       <p>
-        <a href="https://saksham270907-png.github.io/RideHub/">🚀 LIVE DEMO</a>
-        &nbsp;&nbsp;
-        <a href="https://github.com/saksham270907-png/RideHub">📂 SOURCE CODE</a>
+        <a href="https://saksham270907-png.github.io/RideHub/"><img src="https://img.shields.io/static/v1?message=LIVE%20DEMO&color=1D4ED8&style=for-the-badge" alt="Live Demo"/></a>
+        &nbsp;
+        <a href="https://github.com/saksham270907-png/RideHub"><img src="https://img.shields.io/static/v1?message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
       </p>
-      <p><sub>The demo currently shows the frontend; booking and login need the Java backend and MySQL hosted online.</sub></p>
+      <p><sub>The demo currently shows the frontend. Login and booking need the Java backend and MySQL hosted online.</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>🎵 MOODIFY — Music For Your Mood</h3>
-      <p>A frontend project that suggests songs by mood and language, with links to search and play tracks on YouTube.</p>
+      <p>A React music discovery app that helps users find songs for their mood and preferred language.</p>
+      <ul>
+        <li>Explore music across five moods and three languages</li>
+        <li>Search songs and save a personal playlist</li>
+        <li>Review recent activity and listening stats</li>
+      </ul>
       <p><strong>Tech:</strong> React · Vite · JavaScript</p>
       <p>
-        <a href="https://github.com/saksham270907-png/Front-End-Project">📂 SOURCE CODE</a>
+        <a href="https://github.com/saksham270907-png/Front-End-Project"><img src="https://img.shields.io/static/v1?message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
       </p>
     </td>
   </tr>
