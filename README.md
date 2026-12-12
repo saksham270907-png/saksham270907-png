@@ -43,9 +43,9 @@ MINDSET    : Learn • Build • Improve
         <li>Java, JDBC, and MySQL</li>
       </ul>
       <p>
-        <a href="https://saksham270907-png.github.io/RideHub/"><img src="https://img.shields.io/static/v1?message=LIVE%20DEMO&color=1D4ED8&style=for-the-badge" alt="Live Demo"/></a>
+        <a href="https://saksham270907-png.github.io/RideHub/"><img src="https://img.shields.io/static/v1?label=&message=LIVE%20DEMO&color=1D4ED8&style=for-the-badge" alt="Live Demo"/></a>
         &nbsp;
-        <a href="https://github.com/saksham270907-png/RideHub"><img src="https://img.shields.io/static/v1?message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+        <a href="https://github.com/saksham270907-png/RideHub"><img src="https://img.shields.io/static/v1?label=&message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge" alt="Source Code"/></a>
       </p>
       <p><sub>The demo currently shows the frontend. Login and booking need the Java backend and MySQL hosted online.</sub></p>
     </td>
@@ -59,7 +59,7 @@ MINDSET    : Learn • Build • Improve
       </ul>
       <p><strong>Tech:</strong> React · Vite · JavaScript</p>
       <p>
-        <a href="https://github.com/saksham270907-png/Front-End-Project"><img src="https://img.shields.io/static/v1?message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+        <a href="https://github.com/saksham270907-png/Front-End-Project"><img src="https://img.shields.io/static/v1?label=&message=SOURCE%20CODE&color=1D4ED8&style=for-the-badge" alt="Source Code"/></a>
       </p>
     </td>
   </tr>
