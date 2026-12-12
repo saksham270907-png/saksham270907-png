@@ -19,7 +19,7 @@
 </div>
 
 <br/>
-##⚡ Developer Identity
+⚡ Developer Identity
 
 ```text
 NAME       : Saksham Chopra
